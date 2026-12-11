@@ -1,0 +1,10 @@
+[project]
+name = "python-dados-lab"
+version = "0.1.0"
+description = "Laboratório de estudo para praticar NumPy e Pandas."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+]
